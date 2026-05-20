@@ -1,0 +1,7 @@
+export { AdminLocations } from './AdminPages'
+export { AdminDemandes } from './AdminPages'
+export { AdminClients } from './AdminPages'
+export { AdminPaiements } from './AdminPages'
+export { AdminNotifications } from './AdminPages'
+export { AdminBlog } from './AdminPages'
+export { AdminContacts } from './AdminPages'
